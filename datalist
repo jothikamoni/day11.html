@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+        <br><br>
+        <label for="cars">Select cars</label>
+        <select name="cars" id="cars">
+            <optgroup label ="German cars">
+                <option value="BMW">BMW</option>
+                <option value="Dodge">Dodge</option>
+                <option value="skoda">Skoda</option>
+            </optgroup>
+            <optgroup label="Indian cars">
+                <option value="Nano">Nano</option>
+                <option value="swift">Swift</option>
+                <option value="alto">alto</option>
+            </optgroup>
+            <optgroup label="Japense cars">
+                <option value="supramk4">suprmk4</option>
+
+            </optgroup>
+                
+        
+        </select>
+        <button>submit</button>
+    </form>
+</body>
+</html>
